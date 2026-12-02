@@ -1,40 +1,61 @@
-Status do Projeto: Em Andamento
-Engine: Unity
-Linguagem: C#
+<div align="center">
 
+# 🗺️ Curso 3D – Mundo Aberto
 
+**Projeto de estudo do curso de desenvolvimento de jogos 3D em Unity e C#**
 
-Sobre Este Projeto
+![Unity](https://img.shields.io/badge/Unity_6.2-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![URP](https://img.shields.io/badge/URP-222C37?style=for-the-badge&logo=unity&logoColor=white)
+![Status](https://img.shields.io/badge/status-em_andamento-yellow?style=for-the-badge)
 
-Este repositório serve como um ambiente prático de estudo do meu curso de desenvolvimento de jogos 3D. O objetivo é aplicar diretamente os conceitos teóricos da Unity e C# em um projeto funcional.
+</div>
 
-ATENÇÃO: O código aqui pode estar em constante mudança e pode conter soluções experimentais, refletindo o processo de aprendizado.
+---
 
-Funcionalidades Implementadas (Focus do Módulo)
+## 📝 Sobre o Projeto
 
-Os principais sistemas e mecânicas que estou implementando e testando nesta fase são:
+Este repositório é onde pratico o que aprendo no curso de jogos 3D: aplico os conceitos de Unity e C# em um mundo aberto que funciona de verdade.
 
-Movimentação: Sistema de movimento 3D com `CharacterController`.
-Controle de Input: Utilização do *New Input System* da Unity.
-Patrulha e IA: Navegação básica com `NavMeshAgent` (NPC_IA).
-Animação: Controle de estados (`Move`, `Jump`, `Attack`) via `Animator`.
-Detecção de Colisão: Utilização de Triggers (`OnTriggerEnter`) para detectar interação.
+> ⚠️ **Atenção:** o código muda o tempo todo e pode ter soluções experimentais, porque acompanha o processo de aprendizado.
 
-Requisitos para Rodar
+## 🚀 Funcionalidades
 
-Para abrir e rodar este projeto, você precisará ter:
+### 🎯 Gameplay e Sistemas
+- **Movimentação 3D** com `CharacterController`
+- **Controle de input** com o *New Input System*
+- **IA de NPCs:** patrulha e navegação com `NavMeshAgent` (`NPC_AI`)
+- **Animação:** estados `Move`, `Jump` e `Attack` controlados pelo `Animator`
+- **Colisões:** triggers (`OnTriggerEnter`) para interações e hitbox de ataque
+- **Sistema de diálogos** com NPCs (`Dialogue`, `DialogueControl`)
+- **Itens coletáveis** e **teleporte**
 
-1.  Unity Engine: Unity 6.2.
-2.  Visual Studio ou IDE compatível.
+### 🖥️ Cenas
+- `Menu`: menu principal
+- `Mundoabertoaluno`: mundo aberto principal
+- `Gamer Over`: tela de fim de jogo
 
-Como Iniciar
+---
 
-1.  Clone o repositório.
-2.  Abra a pasta clonada através do **Unity Hub**.
-3.  Navegue até `Assets/Scenes` e abra a cena principal (ex: `SampleScene`).
+## 🛠️ Tecnologias
 
-Contato
+- **Engine:** Unity 6.2 (6000.2) – URP
+- **Linguagem:** C#
+- **Pacotes:** Input System · AI Navigation · Cinemachine
 
-Para quem estiver acompanhando o projeto:
+## ▶️ Como Rodar
 
-Criado por: [Denilson]
+**Requisitos:** Unity 6.2 e Visual Studio (ou outra IDE compatível)
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/YrtZone/Curso3D.git
+   ```
+2. Abra a pasta pelo **Unity Hub**.
+3. Abra `Assets/Scenes/Menu.unity` e aperte **Play**.
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Denilson Araujo**: [@YrtZone](https://github.com/YrtZone)
